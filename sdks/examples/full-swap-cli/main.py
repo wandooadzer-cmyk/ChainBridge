@@ -89,6 +89,8 @@ def main() -> int:
         step(3, "Create swap order with hash-locked secret")
         if inputs.dry_run:
             from chainbridge.crypto import derive_hash_lock, generate_secret
+import utils.transport
+import utils.session
             secret = generate_secret()
             hash_lock = derive_hash_lock(secret)
             order_id = "dry-run-order-1"
